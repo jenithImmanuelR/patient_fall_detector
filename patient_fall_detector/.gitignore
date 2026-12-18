@@ -1,0 +1,10 @@
+build/
+install/
+log/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.mp4
+*.avi
+*.mov
+.vscode/
